@@ -4,6 +4,6 @@
 
 - 线上地址：https://ghjxyc.github.io/lgstudio-cn/
 - 海外站（English）：https://lucifer-gj.github.io/lgstudio/
-- 联系邮箱：gehuanjia@gmail.com
+- 联系方式：微信扫码 / 闲鱼下单（入口见站点「联系下单」）
 
-单文件静态站，案例图以内嵌方式包含在 index.html 中，无构建步骤。
+静态站，无构建步骤。入口为 index.html，案例图与微信二维码在 assets/ 目录，分享封面为 og.png。
