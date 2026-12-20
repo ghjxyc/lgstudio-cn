@@ -120,8 +120,11 @@ h3{font-size:18px;margin-bottom:6px}
 .pill{background:#fff;border:1px solid var(--line);border-radius:999px;
   padding:4px 14px;font-size:14px;color:var(--muted)}
 .hero figure{box-shadow:0 18px 40px rgba(90,64,32,.18);border-radius:12px;
-  max-width:440px;width:100%;margin:0 auto}
-.hero figure img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+  max-width:380px;width:100%;margin:0 auto}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.hero-price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:2px 0 12px}
+.hero-price strong{color:var(--accent);font-size:26px;font-weight:800}
+.hero-price span{color:var(--muted);font-size:14px}
 figcaption{font-size:13px;color:var(--muted);padding:8px 4px 0}
 .cards{display:grid;gap:16px;margin-top:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
@@ -159,7 +162,16 @@ details p{color:var(--muted);margin-top:8px;font-size:15px}
 .contact-card{border:1px solid var(--line);border-radius:var(--radius);
   padding:26px 20px;text-align:center;color:var(--muted);background:var(--card)}
 .contact-card b{color:var(--ink);display:block;font-size:17px;margin-bottom:10px}
-.contact-card img{display:block;margin:0 auto;width:180px;height:180px;max-width:100%;border-radius:12px}
+.contact-card img{display:block;margin:0 auto;width:132px;height:132px;max-width:100%;border-radius:12px;border:1px solid var(--line)}
+.contact-card.primary{border:1.5px solid var(--accent);text-align:left}
+.contact-card.primary .btn{padding:12px 26px;font-size:16px}
+.contact-services{list-style:none;margin:14px 0 18px;font-size:15px}
+.contact-services li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.contact-services li:last-child{border-bottom:0}
+.contact-services .amt{color:var(--accent);font-weight:700;white-space:nowrap}
+header .btn,.hero .btn,.contact-card .btn{transition:transform .15s ease-out,opacity .15s ease-out}
+@media(hover:hover){header .btn:hover,.hero .btn:hover,.contact-card .btn:hover{transform:translateY(-1px)}}
+@media(prefers-reduced-motion:reduce){header .btn,.hero .btn,.contact-card .btn{transition:none}}
 .contact-card .btn{margin-top:8px}
 footer{margin-top:60px;border-top:1px solid var(--line);padding:26px 0 40px;
   color:var(--muted);font-size:14px}
@@ -173,7 +185,7 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding:26px 0 40px;
   .case-grid .wide{grid-column:span 2}
   .deliver{grid-template-columns:repeat(3,1fr)}
   .steps{grid-template-columns:repeat(3,1fr)}
-  .contact{grid-template-columns:repeat(2,1fr)}
+  .contact{grid-template-columns:1.15fr .85fr}
 }
 @media(min-width:1024px){ .cards{grid-template-columns:repeat(3,1fr)}
   .cards .card:last-child{grid-column:auto} }
@@ -192,7 +204,7 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding:26px 0 40px;
       <a href="#quote">报价估算</a>
       <a href="#faq">常见问题</a>
     </nav>
-    <a class="btn small" href="#contact">联系下单</a>
+    <a class="btn ghost small" href="#contact">联系下单</a>
   </div>
 </header>
 
@@ -208,10 +220,8 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding:26px 0 40px;
           <a class="btn" href="#quote">估算我的价格</a>
           <a class="btn ghost" href="#case">先看真实案例</a>
         </div>
+        <p class="hero-price"><strong>29 元起</strong><span>含 2 次免费修改 · 平台下单有保障</span></p>
         <div class="pills">
-          <span class="pill">29 元起</span>
-          <span class="pill">含 2 次免费修改</span>
-          <span class="pill">平台下单有保障</span>
           <span class="pill">急单可加急</span>
           <span class="pill">中英双语 · 海外版同步运营</span>
         </div>
@@ -429,15 +439,22 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding:26px 0 40px;
     <h2>把素材发我，先免费评估</h2>
     <p class="lead">不确定能不能做、要多少钱，先发素材问一句，不合适不收费。</p>
     <div class="contact">
+      <div class="contact-card primary">
+        <b>闲鱼下单（推荐）</b>
+        <p>通过闲鱼沟通下单，平台担保交易，确认收货后再结算。</p>
+        <ul class="contact-services">
+          <li><span>PPT 美化排版</span><span class="amt">39 元起 / 10 页内</span></li>
+          <li><span>宣传册 / 三折页排版</span><span class="amt">99 元起 / 份</span></li>
+          <li><span>海报 / 菜单 / 价目表</span><span class="amt">49 元起 / 张</span></li>
+          <li><span>简历排版</span><span class="amt">29 元起 / 份</span></li>
+          <li><span>Excel 表格整理</span><span class="amt">39 元起 / 份</span></li>
+        </ul>
+        <a class="btn" href="https://m.tb.cn/h.jxjt188?tk=T2p06M3VhlR" target="_blank" rel="noopener">打开我的闲鱼 ↗</a>
+      </div>
       <div class="contact-card">
         <b>微信扫码添加</b>
         <img src="assets/wechat-qr.webp" alt="L·G Studio 微信二维码" width="720" height="720" loading="lazy" decoding="async">
         <p>L·G Studio<br>扫码添加，备注来意</p>
-      </div>
-      <div class="contact-card">
-        <b>闲鱼下单</b>
-        <p>通过闲鱼沟通下单，平台担保交易，确认收货后再结算。</p>
-        <a class="btn" href="https://m.tb.cn/h.jxjt188?tk=T2p06M3VhlR" target="_blank" rel="noopener">打开我的闲鱼 ↗</a>
       </div>
     </div>
   </section>
